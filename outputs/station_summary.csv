@@ -1,0 +1,2116 @@
+ChargerID,total_kWh,sessions,location,type
+1,5646.09,383,hotel,Slow
+2,1158.71,63,hotel,Slow
+3,7701.15,549,company,Slow
+5,9424.57,402,apartment,Slow
+7,337.83,30,resort,Slow
+8,1655.82,117,hotel,Slow
+9,6619.28,442,hotel,Slow
+10,2508.23,137,hotel,Slow
+13,8050.24,500,apartment,Slow
+14,1840.07,150,public area,Slow
+15,644.2,46,company,Slow
+16,3238.8,233,apartment,Slow
+17,2680.12,161,company,Slow
+18,6365.3,483,hotel,Slow
+19,10858.38,501,resort,Slow
+20,7515.11,476,resort,Slow
+21,7454.7,367,apartment,Slow
+22,5214.4,324,hotel,Slow
+23,4649.56,149,public area,Slow
+24,2899.55,113,public institution,Slow
+25,9362.91,636,hotel,Slow
+26,5943.66,221,public area,Slow
+27,2335.91,100,restaurant,Slow
+28,2477.1,124,apartment,Slow
+29,8012.75,542,resort,Slow
+30,8504.54,510,resort,Slow
+32,1685.28,105,hotel,Slow
+33,8091.71,510,apartment,Slow
+34,6247.8,249,restaurant,Slow
+37,3776.9,228,company,Slow
+38,2109.19,163,hotel,Slow
+42,6576.87,476,hotel,Slow
+43,3342.3,179,resort,Slow
+44,2611.6,221,apartment,Slow
+45,2831.49,144,company,Slow
+46,4198.44,225,hotel,Slow
+48,1981.2,100,apartment,Slow
+49,3186.69,134,public area,Slow
+50,1247.97,109,public area,Slow
+52,7167.1,354,apartment,Slow
+54,3529.51,187,resort,Slow
+55,3042.48,150,resort,Slow
+56,2308.7,120,public area,Slow
+59,9467.95,448,apartment,Slow
+60,220.41,16,public area,Slow
+61,1057.4,87,hotel,Slow
+62,910.27,109,public area,Slow
+64,7446.8,455,apartment,Slow
+65,1759.4,138,public area,Slow
+66,7437.56,415,resort,Slow
+68,2601.09,138,resort,Slow
+69,7961.25,477,apartment,Slow
+72,916.12,51,accommodation,Slow
+73,225.47,18,public area,Slow
+74,2087.8,107,apartment,Slow
+76,1876.6,124,resort,Slow
+77,380.31,27,public institution,Slow
+79,1925.8,143,resort,Slow
+80,7181.01,394,public area,Slow
+81,779.84,60,company,Slow
+82,4164.43,224,apartment,Slow
+83,5375.05,201,public area,Slow
+84,1611.86,99,public area,Slow
+85,867.1,52,public area,Slow
+86,25.709999999999997,3,hotel,Slow
+87,4042.56,188,resort,Slow
+88,2471.3,132,apartment,Slow
+89,4083.44,190,resort,Slow
+90,3135.32,183,public area,Slow
+91,557.78,22,hotel,Slow
+92,1731.1,99,apartment,Slow
+93,863.9,69,company,Slow
+95,8755.32,565,hotel,Slow
+96,4231.51,164,public area,Slow
+97,292.42,13,hotel,Slow
+99,2729.35,181,hotel,Slow
+100,3622.08,196,company,Slow
+101,2249.6,142,company,Slow
+102,3125.14,201,hotel,Slow
+103,673.6999999999999,74,public institution,Slow
+104,1867.78,159,hotel,Slow
+105,2601.39,180,hotel,Slow
+107,3994.57,147,public area,Slow
+108,1064.96,65,restaurant,Slow
+109,1059.3,85,hotel,Slow
+110,878.74,63,golf,Slow
+111,872.36,37,hotel,Slow
+112,653.74,47,company,Slow
+113,1331.56,122,resort,Slow
+114,1699.2,124,apartment,Slow
+116,6031.68,294,company,Slow
+117,2174.72,190,public area,Slow
+118,5237.3,219,public institution,Slow
+119,206.56,15,public institution,Slow
+120,322.29,16,public area,Slow
+121,1734.49,116,hotel,Slow
+123,7450.37,443,apartment,Slow
+125,1699.88,101,hotel,Slow
+126,6025.3,302,resort,Slow
+127,1471.47,89,resort,Slow
+128,2337.9,166,hotel,Slow
+129,1941.65,117,golf,Slow
+130,761.77,51,golf,Slow
+132,1195.09,107,public area,Slow
+134,657.87,44,public institution,Slow
+136,1514.5,117,hotel,Slow
+137,67.64999999999999,7,public area,Slow
+139,2448.66,160,public area,Slow
+140,7394.92,329,apartment,Slow
+145,1056.18,72,public area,Slow
+146,1280.6000000000001,96,company,Slow
+147,675.61,77,public institution,Slow
+149,2746.31,154,resort,Slow
+150,1264.69,90,resort,Slow
+152,351.14,16,public institution,Slow
+153,1281.0,120,public area,Slow
+154,7312.08,305,public area,Slow
+155,2625.9,122,apartment,Slow
+156,452.17,30,hotel,Slow
+157,144.39000000000001,26,public institution,Slow
+158,4184.46,150,public area,Slow
+159,781.3,78,public area,Slow
+160,481.55,30,sightseeing,Slow
+161,660.7,34,public area,Slow
+162,1688.1,59,resort,Slow
+163,10836.19,630,resort,Slow
+164,2299.51,195,resort,Slow
+166,1009.4,65,company,Slow
+167,751.19,52,resort,Slow
+168,3347.3,189,public area,Slow
+170,1040.79,94,public area,Slow
+171,3322.09,146,golf,Slow
+172,1613.09,69,hotel,Slow
+173,4693.51,386,public area,Slow
+174,1879.71,144,hotel,Slow
+175,2365.13,102,public area,Slow
+176,1652.7,59,public area,Slow
+177,7004.74,301,apartment,Slow
+178,1806.75,116,public area,Slow
+180,249.6,27,company,Slow
+181,741.8100000000001,51,public area,Slow
+182,2783.6,262,company,Slow
+185,1515.05,93,golf,Slow
+187,1936.6299999999999,71,company,Slow
+188,4312.6,153,public area,Slow
+189,305.09999999999997,41,public institution,Slow
+190,3790.94,284,company,Slow
+191,3034.49,108,resort,Slow
+194,857.6,99,company,Slow
+195,725.97,38,resort,Slow
+198,2413.98,188,restaurant,Slow
+199,737.05,35,public institution,Slow
+200,7230.5,297,apartment,Slow
+202,1193.1,130,hotel,Slow
+203,2267.79,106,company,Slow
+204,1626.9,107,company,Slow
+205,1966.68,100,public area,Slow
+206,2103.47,97,resort,Slow
+208,925.4,89,golf,Slow
+210,710.19,47,hotel,Slow
+211,6610.82,285,company,Slow
+213,1388.2,98,public area,Slow
+214,6502.33,230,public area,Slow
+215,1008.72,51,resort,Slow
+217,2476.19,143,hotel,Slow
+219,2010.65,94,public area,Slow
+221,1940.2,66,public area,Slow
+222,1297.99,92,company,Slow
+224,2203.88,218,public area,Slow
+225,472.4,49,public area,Slow
+226,1650.5,50,apartment,Slow
+227,289.3,38,company,Slow
+230,3204.27,194,public area,Slow
+232,5309.0,228,apartment,Slow
+233,625.9,58,public area,Slow
+234,290.17,15,hotel,Slow
+235,1386.5,78,public area,Slow
+236,3547.94,328,market,Slow
+237,3025.13,112,company,Slow
+238,5137.81,214,public area,Slow
+242,2469.29,124,golf,Slow
+244,3032.12,213,company,Slow
+246,121.63,12,resort,Slow
+248,2599.06,167,public institution,Slow
+249,2937.12,103,public institution,Slow
+250,5123.68,174,public area,Slow
+251,3156.68,95,market,Slow
+252,250.04,14,public area,Slow
+253,903.31,69,resort,Slow
+254,380.40999999999997,25,restaurant,Slow
+257,239.57999999999998,27,company,Slow
+258,971.37,47,public area,Slow
+260,9542.07,393,public institution,Slow
+262,3463.49,248,restaurant,Slow
+263,1880.94,101,hotel,Slow
+264,5897.24,423,hotel,Slow
+265,574.2,18,public area,Slow
+267,1924.9,84,company,Slow
+269,820.01,76,company,Slow
+270,4520.78,321,company,Slow
+273,9409.96,566,resort,Slow
+274,1505.93,60,resort,Slow
+275,420.1,56,public area,Slow
+277,2393.13,154,public area,Slow
+278,2475.0,88,apartment,Slow
+279,144.0,14,hotel,Slow
+281,1132.09,61,restaurant,Slow
+283,2680.7,153,resort,Slow
+284,4550.8,235,resort,Slow
+285,1021.7,58,hotel,Slow
+286,881.0,47,hotel,Slow
+287,10884.0,461,apartment,Slow
+289,199.24,32,public area,Slow
+290,935.28,59,resort,Slow
+291,8397.6,335,public institution,Slow
+296,455.41,45,hotel,Slow
+298,105.16,10,public area,Slow
+300,4588.2,263,hotel,Slow
+301,2289.8,123,resort,Slow
+303,4914.8,266,resort,Slow
+304,3675.2,205,resort,Slow
+305,3169.3,96,resort,Slow
+306,2390.0,211,apartment,Slow
+307,499.32,40,public area,Slow
+308,2178.4,226,company,Slow
+309,138.4,9,golf,Slow
+310,269.26,30,restaurant,Slow
+311,1372.97,84,public area,Slow
+312,1016.62,58,public area,Slow
+315,1002.21,44,resort,Slow
+317,559.6,34,hotel,Slow
+319,155.6,34,public area,Slow
+320,10288.89,423,camping,Slow
+322,258.3,33,hotel,Slow
+326,492.65,18,public area,Slow
+327,3982.68,440,market,Slow
+328,467.8,26,hotel,Slow
+329,3429.2200000000003,235,company,Slow
+331,2221.29,110,company,Slow
+334,2492.65,203,apartment,Slow
+343,992.3,42,apartment,Slow
+347,2245.8,79,apartment,Slow
+348,292.67,15,public area,Slow
+349,711.69,41,hotel,Slow
+350,1678.7,60,apartment,Slow
+354,1317.5,73,apartment,Slow
+356,858.82,48,public area,Slow
+357,1533.3,67,public area,Slow
+358,51.16,2,public institution,Slow
+359,2068.53,93,apartment,Slow
+360,830.13,38,apartment,Slow
+361,199.56,18,public parking lot,Fast
+362,321.2,14,public institution,Slow
+363,384.93,20,public parking lot,Fast
+364,521.51,32,public area,Fast
+365,75.34,6,public area,Fast
+366,491.07,25,market,Fast
+367,12.36,1,company,Fast
+368,219.1,11,resort,Slow
+369,700.9,44,public area,Fast
+370,7483.98,385,apartment,Slow
+371,5033.89,239,apartment,Slow
+372,6060.0199999999995,199,apartment,Slow
+373,7754.05,270,apartment,Slow
+374,7721.25,302,apartment,Slow
+375,10525.69,385,apartment,Slow
+376,6457.51,230,apartment,Slow
+377,8107.34,221,public area,Slow
+378,180.29,11,public institution,Fast
+379,431.46,41,public parking lot,Fast
+380,754.47,45,public area,Fast
+381,92.04,5,public area,Fast
+382,254.51,25,public area,Fast
+383,172.09,7,restaurant,Fast
+384,856.83,51,public area,Fast
+385,447.05,24,public institution,Fast
+386,37.03,2,public institution,Fast
+387,162.89,12,public area,Fast
+388,180.16,7,public institution,Fast
+389,698.92,31,public institution,Slow
+390,288.5,15,apartment,Slow
+391,344.8,18,apartment,Slow
+392,82.41,5,public institution,Slow
+393,278.1,14,public institution,Slow
+394,589.9300000000001,44,public area,Fast
+395,860.92,49,public area,Fast
+396,384.19,29,apartment,Slow
+397,1067.5,93,apartment,Slow
+398,169.74,12,public institution,Fast
+399,444.35,20,company,Fast
+400,1642.07,143,public area,Fast
+401,751.54,58,public parking lot,Fast
+402,1567.25,94,public institution,Fast
+403,48.72,8,sightseeing,Slow
+404,46.75,4,sightseeing,Slow
+405,294.4,17,public parking lot,Fast
+406,37.379999999999995,8,apartment,Slow
+407,74.5,3,public institution,Fast
+408,20.2,3,apartment,Slow
+409,247.24,12,public area,Fast
+410,32.23,2,public institution,Fast
+411,346.2,14,sightseeing,Fast
+412,238.9,14,public parking lot,Fast
+413,19.58,2,public area,Fast
+414,228.85,26,sightseeing,Slow
+415,600.12,54,public area,Fast
+416,88.6,8,public institution,Fast
+417,141.95,13,public parking lot,Fast
+418,147.31,6,public institution,Fast
+419,26.380000000000003,4,restaurant,Slow
+420,18.22,1,apartment,Slow
+421,110.28999999999999,8,public area,Fast
+422,544.27,35,sightseeing,Fast
+423,439.79,46,public area,Fast
+424,234.59,26,public parking lot,Fast
+425,769.91,40,public parking lot,Fast
+426,584.8,35,public institution,Slow
+427,435.2,28,public institution,Slow
+428,242.31,16,resort,Slow
+429,472.2,32,public institution,Slow
+430,9620.49,349,camping,Slow
+431,10334.76,425,camping,Slow
+432,1822.24,63,camping,Slow
+433,9292.41,349,camping,Slow
+434,683.38,48,public institution,Fast
+435,1177.41,54,public institution,Fast
+436,278.46,29,public area,Fast
+437,322.52,30,public area,Fast
+438,131.93,9,public institution,Fast
+439,171.16,9,hotel,Fast
+440,109.14999999999999,4,restaurant,Fast
+441,134.82,15,public area,Slow
+442,33.379999999999995,2,public area,Fast
+443,189.55,13,public parking lot,Fast
+444,110.41,6,public area,Fast
+445,846.42,45,public area,Fast
+446,240.05,16,public institution,Fast
+447,362.54,25,public area,Fast
+448,122.89,10,public institution,Fast
+449,2722.12,71,restaurant,Fast
+450,381.3,16,public parking lot,Fast
+451,788.32,33,public parking lot,Fast
+452,202.9,20,public area,Fast
+453,456.37,56,public parking lot,Fast
+454,44.300000000000004,4,public parking lot,Slow
+455,227.24,16,hotel,Slow
+456,445.99,33,hotel,Slow
+457,97.89,7,public area,Fast
+458,130.33,8,public institution,Fast
+459,63.260000000000005,4,public institution,Fast
+460,290.44,15,public area,Fast
+461,592.4499999999999,30,public area,Fast
+462,125.1,10,public institution,Slow
+463,61.5,3,apartment,Slow
+464,728.56,57,public institution,Fast
+465,119.58,3,public institution,Fast
+466,35.32,2,public institution,Fast
+467,265.65,15,resort,Fast
+468,1029.9,122,public institution,Slow
+469,285.96,29,public institution,Fast
+470,51.339999999999996,3,apartment,Fast
+471,4.64,1,apartment,Slow
+472,225.02,11,company,Fast
+473,2529.27,102,market,Fast
+474,450.46999999999997,29,apartment,Fast
+475,427.65,20,public area,Slow
+477,269.2,20,apartment,Slow
+479,283.61,23,hotel,Slow
+481,937.5,44,golf,Slow
+482,928.3000000000001,63,company,Slow
+483,2470.6,173,hotel,Slow
+489,326.24,33,restaurant,Slow
+491,2150.58,104,company,Slow
+492,2639.01,172,company,Slow
+495,448.79,25,resort,Fast
+496,89.53,6,public area,Slow
+497,57.379999999999995,2,market,Fast
+498,145.4,9,public area,Slow
+499,35.18,2,public parking lot,Fast
+500,17.22,3,restaurant,Slow
+501,99.58,6,sightseeing,Fast
+502,43.29,3,public parking lot,Fast
+503,621.53,37,public parking lot,Fast
+504,213.46,9,public institution,Fast
+505,116.38,9,resort,Slow
+506,392.1,13,resort,Fast
+507,260.39,11,public area,Fast
+508,748.36,39,public area,Fast
+509,153.66,8,public area,Fast
+510,128.96,7,resort,Fast
+511,290.28,17,public institution,Fast
+512,4597.2,268,public area,Slow
+513,4254.1,347,public area,Slow
+514,154.58,15,resort,Slow
+515,214.6,20,sightseeing,Slow
+516,84.28999999999999,7,hotel,Fast
+517,144.38,9,public parking lot,Slow
+518,75.8,10,sightseeing,Slow
+519,618.34,35,public area,Slow
+520,439.76,21,public area,Slow
+521,176.09,9,public area,Fast
+522,1301.3,68,public parking lot,Fast
+523,265.13,9,public area,Fast
+524,537.22,26,public parking lot,Fast
+525,246.93,12,restaurant,Fast
+526,59.019999999999996,8,restaurant,Slow
+527,22.68,1,public area,Slow
+528,172.94,6,public area,Fast
+529,14.2,2,sightseeing,Slow
+530,1718.8,86,public parking lot,Fast
+531,406.13,22,hotel,Fast
+532,478.64,26,public area,Fast
+533,1072.97,50,public area,Fast
+534,151.98,11,public parking lot,Fast
+535,11.78,1,public institution,Fast
+536,260.44,10,public area,Fast
+537,33.56,5,public parking lot,Fast
+538,149.48,11,public parking lot,Fast
+539,795.38,26,sightseeing,Fast
+540,182.02,12,public area,Fast
+541,1694.92,78,public parking lot,Fast
+542,224.01999999999998,12,resort,Slow
+543,322.04,13,public area,Fast
+544,826.07,27,market,Fast
+545,216.76,11,public institution,Slow
+546,206.76,8,public parking lot,Fast
+548,512.4,50,public institution,Slow
+549,317.43,22,public area,Fast
+550,652.19,35,public institution,Fast
+551,726.6,73,public institution,Slow
+552,647.9,61,public institution,Slow
+553,323.2,19,public institution,Slow
+554,428.65999999999997,28,public institution,Fast
+555,785.6,51,public institution,Slow
+556,365.8,35,public institution,Slow
+557,574.5,44,public institution,Slow
+558,67.19,4,public area,Fast
+559,466.75,36,public institution,Fast
+560,110.47,8,public institution,Fast
+561,288.49,20,public institution,Fast
+562,72.45,5,public institution,Fast
+563,235.18,12,public institution,Fast
+564,266.77,18,public area,Fast
+565,1449.93,99,public area,Fast
+566,184.95,7,public institution,Fast
+567,475.82,35,public institution,Fast
+568,346.63,18,public institution,Fast
+569,482.41,66,restaurant,Slow
+570,187.56,21,public institution,Fast
+571,2344.01,152,company,Slow
+572,379.4,41,apartment,Slow
+573,8737.4,670,market,Slow
+574,78.22,7,resort,Slow
+575,76.45,10,resort,Slow
+576,77.82000000000001,6,resort,Slow
+577,251.2,35,sightseeing,Slow
+578,2082.59,174,apartment,Slow
+579,2094.39,194,apartment,Slow
+580,2150.64,198,apartment,Slow
+581,2010.64,180,apartment,Slow
+582,448.55,17,public institution,Fast
+586,27.5,7,sightseeing,Slow
+587,259.03999999999996,11,public area,Fast
+588,68.11,3,sightseeing,Fast
+589,108.51,19,sightseeing,Slow
+590,488.94,20,market,Fast
+592,1507.14,84,sightseeing,Fast
+595,124.18,5,sightseeing,Fast
+596,566.13,27,public parking lot,Fast
+598,356.98,19,public area,Fast
+599,117.84,10,resort,Slow
+601,160.34,6,public parking lot,Fast
+602,232.74,17,sightseeing,Fast
+604,330.91,16,public parking lot,Fast
+606,295.59,9,resort,Fast
+607,1292.82,85,company,Fast
+608,95.49000000000001,4,public parking lot,Fast
+609,121.57,13,sightseeing,Fast
+611,64.2,11,restaurant,Slow
+612,191.78,17,public area,Fast
+613,2005.3799999999999,165,hotel,Slow
+614,62.239999999999995,5,public area,Slow
+618,105.7,7,public institution,Slow
+619,1126.26,56,public parking lot,Fast
+620,78.99000000000001,6,public parking lot,Slow
+621,571.5699999999999,20,restaurant,Fast
+622,269.62,14,public parking lot,Fast
+623,250.67000000000002,17,public area,Fast
+624,666.52,37,public parking lot,Fast
+625,217.34,12,resort,Slow
+626,6.35,1,public area,Slow
+627,304.4,19,public parking lot,Fast
+628,13.02,1,public institution,Slow
+629,52.44,9,resort,Slow
+630,375.1,38,apartment,Slow
+631,117.85000000000001,12,hotel,Slow
+632,88.0,9,apartment,Slow
+633,66.1,4,public institution,Slow
+634,133.81,14,apartment,Slow
+635,492.0,12,public institution,Slow
+636,6.0,1,apartment,Slow
+637,6.2,1,apartment,Slow
+638,48.89,10,public area,Slow
+639,224.37,9,company,Fast
+640,1048.52,61,company,Fast
+641,1025.01,33,public institution,Fast
+642,770.69,44,company,Fast
+643,644.95,29,public area,Fast
+644,441.1,36,restaurant,Fast
+645,480.83,29,sightseeing,Fast
+646,1314.6,116,public institution,Slow
+647,37.620000000000005,3,hotel,Fast
+648,293.48,11,public institution,Fast
+649,16.08,1,hotel,Fast
+650,80.9,4,public institution,Fast
+651,575.74,41,public area,Fast
+652,98.23,6,company,Fast
+653,74.69999999999999,3,public institution,Slow
+654,84.56,4,company,Fast
+655,34.1,2,hotel,Fast
+656,117.5,9,hotel,Fast
+657,156.93,9,public parking lot,Fast
+658,63.63,4,public institution,Fast
+659,48.6,5,sightseeing,Slow
+660,1226.77,34,public institution,Fast
+661,66.73,4,company,Fast
+662,2632.63,159,company,Slow
+663,2578.03,185,company,Slow
+664,2695.59,166,company,Slow
+665,2873.45,134,company,Slow
+666,2651.05,161,company,Slow
+667,2807.46,163,company,Slow
+668,396.4,13,market,Fast
+669,239.05,14,sightseeing,Fast
+670,430.45,31,public area,Fast
+671,219.17000000000002,11,sightseeing,Fast
+672,3022.66,89,public area,Fast
+673,343.0,11,market,Fast
+674,994.44,38,public area,Fast
+675,491.36,17,restaurant,Fast
+676,241.6,12,restaurant,Fast
+677,688.79,34,public parking lot,Fast
+678,341.01,22,public parking lot,Fast
+679,218.06,10,market,Fast
+680,348.15999999999997,19,public parking lot,Fast
+681,50.83,5,public institution,Fast
+682,467.90999999999997,29,public parking lot,Fast
+683,639.17,32,sightseeing,Fast
+684,202.65,9,public parking lot,Fast
+685,327.0,16,public area,Fast
+686,643.34,42,public area,Fast
+687,200.77,12,public parking lot,Fast
+688,276.8,14,public parking lot,Fast
+689,532.21,17,market,Fast
+690,42.410000000000004,2,public area,Fast
+691,28.009999999999998,2,public institution,Fast
+692,83.39,7,public area,Fast
+693,179.97,9,public area,Fast
+694,20.35,4,restaurant,Slow
+695,39.6,5,restaurant,Slow
+696,112.46000000000001,4,public area,Fast
+697,142.24,12,public area,Fast
+698,21.59,1,public area,Fast
+699,300.67,43,public parking lot,Slow
+700,138.32,10,public area,Fast
+701,204.55,35,market,Fast
+702,237.09,9,market,Fast
+703,1418.86,146,restaurant,Slow
+704,159.56,27,company,Slow
+705,115.5,9,resort,Slow
+706,301.82,24,resort,Slow
+707,86.8,9,company,Slow
+708,148.97,8,resort,Slow
+709,1.18,1,apartment,Slow
+710,53.75,8,company,Slow
+711,107.48,8,company,Slow
+712,62.48,15,resort,Slow
+713,28.7,4,public area,Slow
+714,1117.6,78,public institution,Slow
+715,107.94,17,resort,Slow
+716,146.82999999999998,14,resort,Slow
+717,164.79999999999998,8,resort,Slow
+718,303.16,18,resort,Slow
+719,1623.8,188,public area,Slow
+720,49.6,3,public institution,Slow
+721,3.0999999999999996,2,public institution,Slow
+722,3.25,1,public area,Slow
+723,395.3,21,public institution,Slow
+724,790.7,46,public institution,Slow
+725,204.91,11,public institution,Fast
+726,29.23,7,public area,Fast
+727,235.0,13,public institution,Slow
+728,726.77,50,public parking lot,Fast
+729,362.08,20,company,Fast
+730,58.96,8,public area,Slow
+731,749.82,28,apartment,Fast
+732,3136.2799999999997,124,public institution,Fast
+733,490.90000000000003,49,public institution,Slow
+734,54.86,7,hotel,Fast
+735,1240.78,59,apartment,Slow
+736,191.63,7,hotel,Fast
+737,206.66,14,resort,Slow
+738,2318.95,134,apartment,Slow
+739,44.760000000000005,5,public area,Slow
+740,518.72,39,apartment,Slow
+741,1819.44,73,apartment,Slow
+742,14.16,4,public area,Slow
+743,46.67,5,public area,Slow
+744,46.97,4,public area,Slow
+745,544.58,29,apartment,Fast
+746,181.76,18,public parking lot,Fast
+747,471.86,26,apartment,Fast
+748,1.9,3,public institution,Slow
+749,89.55,7,public parking lot,Fast
+750,7.64,1,public institution,Fast
+751,982.0,56,apartment,Slow
+752,108.09,6,public area,Fast
+753,271.89,11,market,Fast
+754,462.74,28,apartment,Slow
+755,335.36,14,public institution,Fast
+756,128.46,6,public area,Fast
+759,263.54,17,public area,Fast
+760,510.4,28,public area,Fast
+761,117.99,4,market,Fast
+762,136.75,11,public institution,Fast
+763,268.13,25,public institution,Fast
+764,229.02,15,public institution,Slow
+765,401.92,28,market,Fast
+766,581.15,29,public institution,Fast
+767,109.93,5,market,Fast
+768,420.15,23,hotel,Fast
+769,233.18,16,public area,Fast
+770,1370.66,37,public parking lot,Fast
+771,586.89,23,public area,Fast
+772,28.08,2,market,Fast
+773,1054.28,37,restaurant,Fast
+774,404.32,21,market,Fast
+775,111.86,9,market,Fast
+776,391.89,16,company,Fast
+777,112.89999999999999,10,public institution,Fast
+778,169.5,6,market,Fast
+779,714.4399999999999,29,market,Fast
+780,233.62,8,market,Fast
+781,179.56,6,sightseeing,Fast
+782,45.25,8,hotel,Slow
+783,768.11,126,apartment,Slow
+784,140.68,24,apartment,Slow
+785,67.76,10,apartment,Slow
+786,41.19,5,apartment,Slow
+787,52.41,8,restaurant,Slow
+788,36.6,3,sightseeing,Slow
+789,146.2,16,public parking lot,Fast
+791,374.74,25,apartment,Slow
+792,2311.12,163,restaurant,Slow
+793,10.28,2,resort,Slow
+794,8.1,1,public institution,Slow
+795,8.0,1,public institution,Slow
+796,32.1,3,public institution,Slow
+797,20.07,3,sightseeing,Slow
+798,14.5,2,sightseeing,Slow
+799,123.15,19,resort,Slow
+800,7.4,1,public institution,Slow
+801,58.099999999999994,4,public institution,Slow
+802,2.88,2,apartment,Slow
+803,22.88,5,sightseeing,Slow
+804,2.7,2,public institution,Slow
+805,19.72,3,company,Slow
+806,17.9,2,public institution,Slow
+807,7.59,1,apartment,Slow
+808,5.55,1,public institution,Slow
+809,140.37,7,hotel,Slow
+810,131.76,6,resort,Slow
+811,158.3,18,public area,Slow
+812,35.6,3,public parking lot,Slow
+813,21.0,6,public institution,Slow
+814,37.9,4,public institution,Slow
+815,87.60000000000001,9,public institution,Slow
+816,167.7,23,public institution,Slow
+817,691.09,53,hotel,Slow
+818,2.8,1,camping,Slow
+819,160.9,14,public area,Slow
+820,41.1,4,public institution,Slow
+821,133.8,9,public institution,Slow
+822,0.19,1,company,Slow
+823,83.45,9,sightseeing,Slow
+824,107.14,9,resort,Slow
+825,17.1,3,restaurant,Slow
+826,323.13,22,public area,Fast
+827,912.76,57,public area,Fast
+828,19.1,2,public parking lot,Fast
+829,251.04,15,public institution,Fast
+830,109.12,16,public area,Slow
+831,37.089999999999996,5,public parking lot,Fast
+832,161.84,15,sightseeing,Fast
+833,251.31,21,market,Fast
+834,235.86,7,public institution,Fast
+835,215.57,18,market,Fast
+836,120.69999999999999,9,public parking lot,Fast
+837,31.23,2,apartment,Fast
+838,48.22,7,public institution,Fast
+839,162.04,13,public institution,Fast
+840,170.95,22,company,Fast
+841,958.35,29,public area,Fast
+842,468.77,21,public area,Fast
+843,113.79,11,public parking lot,Fast
+844,354.48,20,sightseeing,Fast
+845,650.83,61,market,Fast
+846,158.9,9,public area,Fast
+847,98.10000000000001,8,public area,Fast
+848,95.53,3,public area,Slow
+849,273.76,7,public area,Slow
+850,165.82,6,public parking lot,Fast
+851,93.6,19,public area,Slow
+852,532.65,16,public parking lot,Fast
+853,390.73,24,public area,Fast
+854,576.58,38,public area,Fast
+855,813.45,36,public area,Fast
+856,108.81,5,hotel,Fast
+857,15.72,1,hotel,Fast
+858,101.86,7,public parking lot,Fast
+859,1.48,1,public area,Slow
+860,23.78,1,public area,Fast
+861,190.2,14,public area,Slow
+862,115.59,6,public institution,Fast
+863,563.41,17,market,Fast
+864,257.16,23,public area,Fast
+865,107.99000000000001,2,hotel,Fast
+866,913.07,53,public parking lot,Fast
+867,3.74,1,resort,Slow
+868,50.91,6,public area,Fast
+869,190.11,8,restaurant,Fast
+870,293.08,16,company,Fast
+871,393.83,34,public area,Fast
+872,75.44,2,public institution,Fast
+873,437.03,24,public area,Fast
+874,100.12,4,restaurant,Fast
+875,7.43,1,apartment,Fast
+876,129.51,8,market,Fast
+877,124.96000000000001,10,public parking lot,Fast
+878,60.27,2,hotel,Fast
+879,46.21,3,public area,Fast
+880,457.73,24,sightseeing,Fast
+881,101.46000000000001,4,sightseeing,Fast
+882,650.71,44,public institution,Fast
+883,211.89999999999998,4,apartment,Slow
+884,62.51,1,hotel,Slow
+885,62.97,1,sightseeing,Fast
+886,727.86,44,public institution,Fast
+887,299.58,17,company,Slow
+888,526.46,15,public area,Slow
+889,367.83,14,public parking lot,Fast
+890,117.86,5,company,Slow
+891,314.28,13,market,Fast
+892,328.98,15,restaurant,Fast
+893,68.47,5,resort,Slow
+894,152.08,9,restaurant,Slow
+895,32.98,8,company,Slow
+896,304.7,11,market,Fast
+897,292.37,10,public parking lot,Fast
+898,286.37,15,apartment,Fast
+899,88.68,6,sightseeing,Fast
+900,2271.12,115,public parking lot,Fast
+901,185.2,6,restaurant,Fast
+902,101.8,6,public area,Fast
+903,59.34,2,restaurant,Fast
+904,306.75,16,public institution,Fast
+905,70.5,3,market,Fast
+906,516.35,25,public institution,Fast
+907,2232.24,96,public area,Fast
+908,495.15,24,public area,Fast
+909,61.72,7,restaurant,Slow
+910,18.43,2,restaurant,Slow
+911,71.4,8,public institution,Slow
+912,206.22,8,market,Fast
+913,667.18,36,sightseeing,Fast
+914,714.99,28,market,Fast
+915,1988.33,76,public institution,Fast
+916,272.28,8,market,Fast
+917,264.17,11,resort,Fast
+918,308.43,13,market,Fast
+919,437.63,21,sightseeing,Fast
+920,1542.51,53,public institution,Fast
+921,314.91,15,hotel,Fast
+922,42.25,2,market,Fast
+923,176.89,6,public area,Fast
+924,260.89,10,market,Fast
+925,390.94,16,market,Fast
+926,275.34999999999997,10,market,Fast
+927,150.85,14,resort,Slow
+928,12.27,2,restaurant,Slow
+929,443.71000000000004,17,market,Fast
+930,163.59,10,resort,Slow
+931,288.44,9,market,Fast
+932,832.99,33,resort,Slow
+933,427.11,35,public institution,Fast
+934,53.290000000000006,3,hotel,Fast
+935,106.66,8,hotel,Slow
+936,1076.68,31,public institution,Fast
+937,227.3,25,public institution,Fast
+938,962.92,40,public area,Fast
+939,147.85,4,company,Slow
+940,255.89,10,public area,Fast
+941,70.0,8,public institution,Slow
+942,43.33,2,sightseeing,Fast
+944,55.58,4,public area,Slow
+945,664.84,38,public institution,Slow
+946,266.23,14,public parking lot,Fast
+947,101.49000000000001,4,company,Fast
+948,212.2,23,public institution,Slow
+949,184.85,11,public parking lot,Fast
+950,448.88,26,apartment,Slow
+951,189.92,34,apartment,Slow
+952,12.129999999999999,2,restaurant,Slow
+953,600.38,28,public area,Fast
+954,70.26,5,public parking lot,Fast
+955,1.34,1,public institution,Fast
+956,148.3,21,public institution,Slow
+957,1166.17,69,public parking lot,Fast
+958,26.299999999999997,6,public institution,Slow
+959,167.49,9,public area,Fast
+960,560.22,24,public area,Fast
+961,45.63,7,public institution,Slow
+962,656.82,40,company,Fast
+963,744.73,38,resort,Slow
+964,70.0,3,public institution,Fast
+965,40.75,4,company,Fast
+966,16.46,2,company,Fast
+967,1543.34,87,public parking lot,Fast
+968,546.92,22,public area,Fast
+969,384.26,15,public area,Fast
+970,2618.86,120,public institution,Fast
+971,1398.98,120,public area,Fast
+972,235.45,9,public institution,Fast
+973,423.88,29,golf,Slow
+974,351.58,25,resort,Slow
+975,53.4,7,public area,Slow
+976,173.5,19,public institution,Slow
+977,383.05,100,public institution,Fast
+978,51.58,3,public institution,Fast
+979,328.71000000000004,23,public institution,Fast
+980,213.73,14,public parking lot,Fast
+981,22.24,4,public area,Fast
+982,46.43,9,public institution,Fast
+983,31.39,5,public area,Fast
+984,10.7,7,public institution,Slow
+985,19.86,4,apartment,Fast
+986,31.700000000000003,7,public institution,Slow
+987,17.799999999999997,4,public institution,Slow
+988,156.13,10,public parking lot,Fast
+989,155.2,13,apartment,Fast
+990,11.7,3,public institution,Slow
+991,91.97,21,public institution,Fast
+992,18.0,5,public institution,Slow
+993,118.7,7,public area,Fast
+994,47.74,7,public institution,Fast
+995,5.35,2,public institution,Fast
+996,3.23,1,public parking lot,Fast
+997,25.34,2,public parking lot,Fast
+998,53.5,3,resort,Slow
+999,8.799999999999999,3,sightseeing,Slow
+1000,95.03999999999999,5,public area,Fast
+1001,1844.1,100,public area,Fast
+1002,888.71,47,public parking lot,Fast
+1003,788.79,43,public parking lot,Fast
+1004,1358.93,85,public parking lot,Fast
+1005,1503.28,67,public institution,Fast
+1006,635.81,35,public parking lot,Fast
+1007,45.42,2,apartment,Fast
+1008,51.46,3,public institution,Fast
+1009,72.16,5,sightseeing,Fast
+1010,687.67,39,public institution,Fast
+1011,99.97,7,public area,Fast
+1012,19.74,1,public parking lot,Fast
+1013,55.63,4,market,Fast
+1014,605.46,38,public parking lot,Fast
+1015,256.95,24,company,Slow
+1016,37.39,4,sightseeing,Fast
+1017,284.69,19,public area,Fast
+1018,256.56,20,resort,Slow
+1019,95.47,17,restaurant,Slow
+1020,111.19,8,sightseeing,Fast
+1021,80.26,6,apartment,Slow
+1022,111.29,7,public institution,Fast
+1023,145.0,9,public institution,Slow
+1024,4.1,2,public institution,Slow
+1025,21.65,1,public area,Fast
+1026,22.9,2,apartment,Slow
+1028,55.92,6,company,Slow
+1029,126.99000000000001,10,public institution,Fast
+1030,31.05,3,public institution,Fast
+1031,1102.36,37,market,Fast
+1032,1220.34,95,apartment,Slow
+1033,183.1,12,apartment,Slow
+1034,202.18,13,public parking lot,Fast
+1035,60.2,8,sightseeing,Slow
+1036,49.92,3,public parking lot,Fast
+1037,88.09,8,apartment,Fast
+1038,15.3,2,apartment,Fast
+1039,19.799999999999997,2,apartment,Slow
+1040,8.52,2,company,Fast
+1041,310.92,35,public parking lot,Slow
+1042,679.29,65,market,Fast
+1043,405.8,41,public parking lot,Slow
+1044,46.44,3,public institution,Fast
+1045,890.64,32,public area,Fast
+1046,294.98,16,public area,Fast
+1047,2425.68,84,public area,Fast
+1048,878.05,41,market,Fast
+1049,54.959999999999994,4,market,Fast
+1050,56.4,8,restaurant,Fast
+1051,57.0,6,public institution,Fast
+1052,26.18,2,public institution,Fast
+1053,772.83,29,market,Fast
+1054,148.69,11,public area,Fast
+1055,731.37,67,public institution,Fast
+1056,445.77,39,public institution,Fast
+1057,544.66,24,market,Fast
+1058,48.94,3,public institution,Fast
+1059,300.2,17,public institution,Slow
+1060,138.52,10,market,Fast
+1061,275.69,10,restaurant,Fast
+1062,636.67,42,public parking lot,Fast
+1063,40.78,2,market,Fast
+1064,733.2,57,public area,Fast
+1065,73.3,5,public institution,Fast
+1066,55.59,3,resort,Fast
+1067,97.09,3,restaurant,Fast
+1068,180.54,6,market,Fast
+1069,35.46,2,public institution,Fast
+1070,213.3,13,market,Fast
+1071,11.38,1,market,Fast
+1072,12.35,1,public institution,Fast
+1073,146.37,11,resort,Slow
+1074,1089.84,64,apartment,Fast
+1075,140.52,10,public area,Fast
+1076,206.78,15,public area,Fast
+1077,206.4,16,public institution,Fast
+1078,254.63,20,public area,Fast
+1079,98.44,8,public institution,Fast
+1080,130.3,21,sightseeing,Slow
+1081,226.86,27,apartment,Slow
+1082,400.19,22,public institution,Fast
+1083,367.18,23,public institution,Fast
+1084,491.6,16,public area,Fast
+1085,183.16,6,public area,Fast
+1087,209.39,16,sightseeing,Slow
+1088,795.51,50,public institution,Fast
+1089,101.45,21,public institution,Fast
+1090,152.31,8,public area,Fast
+1091,231.57,14,public parking lot,Fast
+1092,130.0,14,public area,Slow
+1093,246.26999999999998,17,sightseeing,Fast
+1094,50.18,5,hotel,Slow
+1095,166.04,11,sightseeing,Fast
+1096,587.77,62,market,Fast
+1097,130.93,6,public parking lot,Fast
+1098,203.17,10,public institution,Fast
+1100,201.85,14,public institution,Fast
+1101,87.18,10,market,Fast
+1103,173.0,11,public area,Fast
+1104,357.74,24,market,Fast
+1105,12.6,2,public institution,Slow
+1106,1049.72,46,public institution,Fast
+1108,22.22,3,resort,Fast
+1109,62.769999999999996,8,public institution,Fast
+1110,58.36,3,public area,Fast
+1111,348.05,18,apartment,Fast
+1112,254.4,38,public area,Slow
+1113,10.3,1,apartment,Slow
+1114,540.9,36,public parking lot,Fast
+1115,14.94,1,public area,Fast
+1116,515.57,31,public area,Fast
+1117,178.74,8,sightseeing,Fast
+1118,145.81,7,public parking lot,Fast
+1119,295.49,11,public area,Fast
+1120,124.64,15,apartment,Slow
+1121,151.67000000000002,17,apartment,Slow
+1122,9.64,2,market,Slow
+1123,2567.15,74,restaurant,Fast
+1124,83.48,4,public institution,Fast
+1125,329.2,17,public parking lot,Fast
+1126,115.32000000000001,5,public parking lot,Fast
+1127,246.59,15,public area,Fast
+1128,44.12,3,public area,Fast
+1129,64.52,3,apartment,Fast
+1130,15.7,4,public area,Slow
+1131,44.2,2,public area,Slow
+1132,20.72,3,public area,Slow
+1133,368.96,17,public area,Fast
+1134,147.3,14,apartment,Fast
+1135,552.51,28,public area,Fast
+1136,624.75,30,public area,Fast
+1137,182.89,13,public parking lot,Fast
+1138,238.74,22,public area,Fast
+1139,148.1,12,public parking lot,Slow
+1140,64.16,5,public parking lot,Slow
+1141,117.0,12,public parking lot,Slow
+1142,113.81,19,public area,Slow
+1143,594.47,47,hotel,Fast
+1144,149.77,26,public area,Slow
+1145,32.3,5,public institution,Slow
+1146,158.2,17,public institution,Slow
+1147,938.2,41,public institution,Slow
+1148,55.15,8,public area,Slow
+1149,8.28,7,market,Slow
+1150,3.13,2,market,Slow
+1151,31.12,3,company,Slow
+1152,102.74,12,restaurant,Slow
+1153,21.61,2,restaurant,Slow
+1154,77.0,11,restaurant,Slow
+1155,715.74,67,apartment,Slow
+1156,235.47,23,apartment,Slow
+1157,715.5,105,sightseeing,Slow
+1158,38.400000000000006,3,public area,Fast
+1159,19.62,1,public area,Fast
+1160,364.68,26,public area,Fast
+1161,359.35,16,public institution,Fast
+1162,175.7,11,public area,Fast
+1163,2078.47,39,public institution,Fast
+1164,145.8,6,resort,Slow
+1165,317.46999999999997,16,apartment,Slow
+1166,183.87,7,apartment,Fast
+1167,336.93,16,public area,Fast
+1168,2127.73,84,market,Fast
+1169,135.58,9,public institution,Fast
+1170,30.1,2,restaurant,Slow
+1171,94.25,5,public parking lot,Fast
+1172,94.66,7,apartment,Slow
+1173,47.3,4,public area,Slow
+1174,5.1,2,public area,Slow
+1175,66.3,4,public institution,Slow
+1176,25.0,2,public institution,Slow
+1177,60.59,4,apartment,Slow
+1178,260.8,21,public institution,Slow
+1179,176.1,7,public area,Slow
+1180,84.79,6,public area,Slow
+1181,172.7,16,public area,Slow
+1182,20.5,1,public institution,Slow
+1183,84.7,5,public institution,Slow
+1184,428.64,23,apartment,Slow
+1185,266.65,12,apartment,Slow
+1186,852.08,23,company,Fast
+1187,260.4,41,apartment,Slow
+1188,665.51,54,hotel,Fast
+1189,54.46,9,company,Slow
+1190,86.28,3,apartment,Fast
+1191,15.9,1,sightseeing,Slow
+1192,243.78,19,resort,Slow
+1193,43.78,2,restaurant,Fast
+1194,107.45,13,public institution,Slow
+1195,2317.22,95,public area,Fast
+1197,480.29,50,apartment,Slow
+1198,214.4,19,public institution,Slow
+1199,93.57,11,apartment,Slow
+1200,373.96,38,apartment,Slow
+1201,407.5,34,public institution,Slow
+1202,103.0,13,public institution,Slow
+1203,45.230000000000004,7,public area,Slow
+1204,96.51,20,public area,Slow
+1205,9.27,1,company,Slow
+1206,41.2,4,hotel,Slow
+1208,27.38,4,public parking lot,Slow
+1209,844.18,122,resort,Slow
+1210,237.38,29,resort,Slow
+1211,55.36,7,resort,Slow
+1212,118.55,13,resort,Slow
+1213,45.07,4,public parking lot,Slow
+1214,207.84,26,public parking lot,Slow
+1215,45.349999999999994,5,public parking lot,Slow
+1216,10.44,1,public parking lot,Slow
+1217,215.97,23,company,Slow
+1218,29.03,3,company,Slow
+1219,37.99,5,public parking lot,Slow
+1220,466.73,42,public area,Slow
+1221,80.98,4,public institution,Fast
+1222,638.03,21,apartment,Slow
+1223,523.04,20,apartment,Slow
+1224,591.64,17,public parking lot,Fast
+1225,294.29,27,public institution,Fast
+1226,1068.99,46,market,Fast
+1227,705.87,28,market,Fast
+1228,116.9,4,market,Fast
+1229,49.760000000000005,3,market,Fast
+1230,270.02,16,public parking lot,Fast
+1231,200.13,7,sightseeing,Fast
+1232,83.94999999999999,2,public area,Fast
+1233,1653.34,81,public area,Slow
+1234,263.2,13,public institution,Fast
+1235,337.87,10,public area,Fast
+1236,396.01,12,public area,Fast
+1237,189.93,9,public institution,Fast
+1238,122.66,6,public area,Fast
+1239,352.24,11,public parking lot,Fast
+1240,329.79,25,public parking lot,Fast
+1241,692.39,37,public institution,Fast
+1242,58.7,3,public area,Fast
+1243,85.72999999999999,4,public area,Fast
+1244,232.35999999999999,7,public parking lot,Fast
+1245,250.36,12,public area,Fast
+1246,98.13,5,public area,Fast
+1247,107.03,7,public institution,Fast
+1248,14.74,1,bus garage,Fast
+1249,115.92999999999999,8,camping,Fast
+1250,24.0,5,sightseeing,Slow
+1251,388.73,23,public institution,Fast
+1252,154.12,7,public area,Fast
+1253,269.12,4,hotel,Fast
+1254,132.27,18,resort,Slow
+1255,362.94,17,public area,Fast
+1256,985.67,28,sightseeing,Fast
+1257,85.96000000000001,3,resort,Fast
+1258,169.88,27,company,Slow
+1259,87.06,8,public area,Fast
+1260,220.84,18,sightseeing,Fast
+1261,257.43,11,public parking lot,Fast
+1263,281.02,13,public parking lot,Fast
+1264,290.64,10,sightseeing,Fast
+1265,238.44,15,public area,Fast
+1266,101.5,3,resort,Fast
+1268,28.82,6,resort,Slow
+1274,108.22,8,hotel,Fast
+1276,169.79,6,public area,Fast
+1277,273.22,12,public area,Fast
+1278,18.32,2,restaurant,Slow
+1280,0.06,1,sightseeing,Slow
+1281,42.6,5,apartment,Slow
+1282,317.2,56,public area,Slow
+1283,196.57,30,public institution,Slow
+1284,374.6,17,public area,Slow
+1285,357.1,59,public area,Slow
+1286,11.0,1,public institution,Slow
+1287,40.0,7,public area,Slow
+1288,175.91,25,public institution,Slow
+1289,10.07,2,public institution,Slow
+1290,20.45,3,public area,Slow
+1291,390.29,23,apartment,Fast
+1292,30.25,1,market,Fast
+1293,328.83,20,apartment,Fast
+1294,562.21,46,public parking lot,Fast
+1295,494.12,18,public institution,Fast
+1296,17.880000000000003,2,public institution,Fast
+1297,184.89,14,public institution,Fast
+1298,264.03000000000003,23,public parking lot,Fast
+1299,79.0,4,public institution,Fast
+1300,186.64999999999998,8,golf,Slow
+1301,447.46,35,public institution,Slow
+1302,8.9,2,public institution,Slow
+1303,58.28,9,restaurant,Slow
+1304,73.43,10,restaurant,Slow
+1305,144.99,10,public institution,Slow
+1306,11.25,2,sightseeing,Slow
+1307,128.93,14,public area,Slow
+1308,33.11,2,public institution,Slow
+1309,47.57,8,hotel,Slow
+1310,125.32,6,public institution,Fast
+1311,168.29,6,sightseeing,Fast
+1312,48.12,2,public institution,Slow
+1313,11.04,1,public institution,Slow
+1314,1206.82,148,hotel,Slow
+1315,13.7,5,public institution,Slow
+1316,184.44,17,apartment,Slow
+1317,66.26,7,apartment,Slow
+1318,52.7,5,public institution,Slow
+1319,292.94,18,public institution,Fast
+1320,918.24,43,public institution,Fast
+1321,415.35,21,public institution,Fast
+1322,149.49,9,public area,Fast
+1323,885.3299999999999,33,public area,Fast
+1324,300.39,15,public area,Fast
+1325,39.28,2,public institution,Fast
+1326,105.6,3,public institution,Slow
+1327,455.84000000000003,15,sightseeing,Fast
+1328,3.2,1,public institution,Slow
+1329,19.0,1,company,Slow
+1331,122.33,7,resort,Fast
+1332,124.3,7,public parking lot,Fast
+1333,256.12,10,public area,Fast
+1334,214.03,9,public parking lot,Fast
+1335,1278.33,45,public area,Fast
+1336,189.08,11,public area,Fast
+1338,68.09,2,golf,Slow
+1340,197.60999999999999,9,hotel,Slow
+1341,129.64,10,hotel,Slow
+1342,1184.2,32,market,Fast
+1343,117.98,6,public parking lot,Fast
+1344,181.5,10,market,Fast
+1345,203.61,10,company,Fast
+1346,9.14,6,public area,Slow
+1348,100.71,6,market,Fast
+1349,102.52000000000001,10,public institution,Fast
+1350,437.0,43,public institution,Slow
+1352,293.93,17,public institution,Fast
+1353,165.79,8,public institution,Fast
+1354,21.71,1,public institution,Fast
+1355,442.51,16,company,Fast
+1356,6.81,1,public institution,Fast
+1357,139.06,7,sightseeing,Fast
+1358,1237.58,27,hotel,Fast
+1359,38.26,3,public area,Fast
+1360,119.06,11,public institution,Fast
+1361,201.16,9,sightseeing,Fast
+1362,32.0,2,public institution,Fast
+1363,17.6,3,restaurant,Slow
+1365,22.400000000000002,3,public institution,Slow
+1366,123.83,5,market,Fast
+1367,469.78,29,apartment,Fast
+1368,606.76,35,public parking lot,Fast
+1369,242.96,12,public parking lot,Fast
+1370,90.35,5,public parking lot,Fast
+1371,18.49,1,public parking lot,Fast
+1372,269.9,10,public institution,Slow
+1373,50.6,3,restaurant,Fast
+1374,56.94,3,company,Fast
+1375,204.25,7,company,Fast
+1376,39.68,1,public area,Fast
+1377,421.39,11,public institution,Fast
+1378,69.17,8,company,Fast
+1379,59.31,1,hotel,Fast
+1380,67.48,3,public institution,Fast
+1381,79.28,4,public area,Fast
+1382,15.45,1,apartment,Fast
+1383,55.839999999999996,10,restaurant,Fast
+1384,31.61,2,public institution,Fast
+1385,42.89,2,public parking lot,Fast
+1386,19.71,1,hotel,Fast
+1387,61.43,3,sightseeing,Fast
+1388,24.55,2,public parking lot,Fast
+1389,558.4,83,public institution,Slow
+1390,24.71,4,public institution,Slow
+1391,21.48,3,sightseeing,Slow
+1392,1020.0,94,golf,Slow
+1393,88.1,9,resort,Slow
+1394,162.04,20,public parking lot,Slow
+1395,35.39,8,sightseeing,Slow
+1396,382.09,16,public area,Fast
+1397,135.39,6,market,Fast
+1398,243.92000000000002,12,public area,Fast
+1399,10.74,2,public institution,Fast
+1400,53.87,3,hotel,Slow
+1401,155.79,7,public area,Fast
+1402,48.8,3,public area,Slow
+1403,27.86,2,market,Fast
+1404,21.04,1,restaurant,Fast
+1405,423.52,20,public parking lot,Fast
+1406,238.23,15,public institution,Fast
+1407,151.96,8,public parking lot,Fast
+1408,186.06,7,public area,Fast
+1409,16.63,3,public parking lot,Fast
+1410,29.880000000000003,2,public parking lot,Fast
+1411,298.4,15,resort,Slow
+1412,508.76,21,public area,Fast
+1414,183.85,10,public area,Fast
+1415,113.39,5,market,Fast
+1416,57.22,4,sightseeing,Slow
+1417,326.17,12,public area,Fast
+1418,155.38,19,resort,Slow
+1419,221.4,18,public institution,Fast
+1420,49.48,5,public area,Fast
+1421,265.63,12,public area,Fast
+1422,13.44,1,public institution,Slow
+1423,250.38,6,apartment,Slow
+1424,215.35,5,company,Slow
+1425,34.47,1,public institution,Fast
+1426,46.01,1,apartment,Slow
+1427,52.2,6,public institution,Slow
+1428,400.94,62,public parking lot,Fast
+1429,36.5,6,golf,Slow
+1430,95.69,10,golf,Slow
+1431,73.78999999999999,10,apartment,Slow
+1432,367.79,39,public parking lot,Fast
+1433,798.85,55,public parking lot,Fast
+1434,81.57000000000001,4,public parking lot,Fast
+1435,100.97,4,bus garage,Fast
+1436,259.94,9,bus garage,Fast
+1444,1679.92,40,company,Fast
+1445,13.37,1,public parking lot,Fast
+1446,130.8,13,public institution,Slow
+1447,126.42999999999999,9,public institution,Fast
+1448,169.48,15,public parking lot,Fast
+1449,160.76,7,public area,Fast
+1450,162.24,14,public parking lot,Fast
+1451,149.85,8,public area,Fast
+1452,27.229999999999997,2,public parking lot,Fast
+1453,96.5,7,public institution,Slow
+1454,214.57,12,public institution,Fast
+1455,19.18,1,public parking lot,Fast
+1456,104.93,8,public institution,Fast
+1457,208.21,16,public parking lot,Slow
+1458,298.3,33,public area,Slow
+1459,195.4,32,public area,Slow
+1460,175.5,21,public area,Slow
+1461,684.4,50,public institution,Slow
+1462,485.68,23,public area,Fast
+1463,234.81,17,apartment,Fast
+1464,90.5,10,public institution,Fast
+1465,17.34,1,public institution,Fast
+1466,124.82999999999998,9,public area,Fast
+1467,371.07,23,company,Fast
+1468,195.24,15,market,Fast
+1469,165.49,8,public institution,Fast
+1470,412.6,18,public institution,Slow
+1471,65.4,3,public institution,Slow
+1472,148.82,12,public area,Fast
+1473,16.9,3,public institution,Slow
+1474,62.14,4,public area,Fast
+1475,35.97,1,public parking lot,Fast
+1476,57.06,4,resort,Slow
+1477,136.8,4,bus garage,Fast
+1478,229.27,17,public parking lot,Fast
+1479,21.47,1,public parking lot,Fast
+1480,72.35,4,public area,Fast
+1481,35.1,4,hotel,Slow
+1482,85.58,10,public parking lot,Fast
+1483,39.4,3,sightseeing,Slow
+1484,72.9,7,public institution,Slow
+1485,5.68,1,apartment,Fast
+1486,232.96,8,public institution,Fast
+1487,8.11,1,sightseeing,Slow
+1488,1333.9,64,public parking lot,Fast
+1489,461.86,27,public parking lot,Fast
+1490,1789.36,110,public area,Fast
+1491,95.27000000000001,5,market,Fast
+1493,79.53999999999999,3,apartment,Slow
+1494,193.06,9,apartment,Slow
+1495,111.74,5,apartment,Slow
+1496,46.91,3,apartment,Fast
+1497,136.09,9,apartment,Slow
+1498,17.810000000000002,2,restaurant,Fast
+1499,68.52,2,apartment,Fast
+1500,52.589999999999996,4,apartment,Slow
+1501,23.25,1,apartment,Slow
+1502,108.75,14,public area,Slow
+1503,537.12,23,public area,Fast
+1504,239.71,13,public institution,Fast
+1505,252.96,8,public institution,Fast
+1506,536.79,18,restaurant,Fast
+1507,631.05,45,public area,Slow
+1508,6.58,1,hotel,Slow
+1509,22.020000000000003,2,public parking lot,Slow
+1510,3.27,1,restaurant,Slow
+1511,644.11,65,apartment,Slow
+1512,115.96,13,hotel,Slow
+1513,256.03,9,hotel,Fast
+1514,33.71,2,restaurant,Slow
+1515,35.589999999999996,2,public parking lot,Fast
+1516,48.03,7,sightseeing,Slow
+1517,284.56,17,public parking lot,Fast
+1521,375.39,20,sightseeing,Fast
+1523,216.73,7,sightseeing,Fast
+1524,166.15,11,resort,Fast
+1525,135.77,10,public area,Fast
+1526,26.229999999999997,2,public area,Slow
+1530,34.57,1,restaurant,Fast
+1531,14.26,2,public parking lot,Slow
+1532,249.46,15,public area,Fast
+1533,118.47,5,public parking lot,Fast
+1535,11.84,1,company,Slow
+1536,1045.11,90,company,Slow
+1537,34.85,3,apartment,Slow
+1538,1813.69,43,company,Slow
+1539,4.52,3,market,Fast
+1540,198.84,6,company,Slow
+1541,115.50999999999999,4,public area,Fast
+1542,87.86,4,restaurant,Fast
+1543,0.29000000000000004,2,apartment,Slow
+1544,12.94,2,public area,Fast
+1545,88.78,10,company,Slow
+1546,32.44,5,public parking lot,Slow
+1547,87.07,8,public parking lot,Slow
+1548,226.07999999999998,33,public area,Slow
+1549,42.55,4,restaurant,Slow
+1550,75.12,6,public parking lot,Slow
+1551,156.71,5,public parking lot,Slow
+1552,778.87,33,public area,Slow
+1553,258.94,18,restaurant,Fast
+1554,53.56,3,public parking lot,Fast
+1555,217.25,11,public parking lot,Fast
+1556,422.15,20,sightseeing,Fast
+1557,150.73,6,public area,Fast
+1560,70.2,7,resort,Slow
+1561,156.82,6,sightseeing,Fast
+1563,68.71000000000001,8,resort,Slow
+1566,65.74000000000001,2,apartment,Fast
+1567,39.26,1,hotel,Slow
+1568,269.3,7,public institution,Slow
+1569,9.74,1,restaurant,Slow
+1570,242.67000000000002,22,public parking lot,Fast
+1571,0.78,1,public area,Slow
+1572,650.0,18,apartment,Slow
+1573,549.52,29,public area,Fast
+1574,54.05,2,public parking lot,Fast
+1575,125.32,5,public parking lot,Fast
+1576,247.02,17,public institution,Fast
+1577,189.01,13,company,Slow
+1578,326.37,16,company,Slow
+1579,384.05,9,public institution,Fast
+1580,116.49000000000001,4,public institution,Fast
+1581,87.84,3,public parking lot,Fast
+1582,202.85,9,public institution,Fast
+1583,11.690000000000001,2,public area,Slow
+1584,125.78,9,resort,Fast
+1585,115.67999999999999,9,resort,Slow
+1586,53.92,2,public institution,Fast
+1587,92.89,5,public institution,Fast
+1588,32.6,2,public institution,Slow
+1589,21.25,3,restaurant,Slow
+1590,26.28,3,market,Fast
+1591,65.11,14,restaurant,Slow
+1592,1.1,1,public institution,Slow
+1593,353.6,10,sightseeing,Fast
+1594,25.5,1,hotel,Slow
+1595,45.0,2,sightseeing,Fast
+1597,20.1,2,restaurant,Slow
+1598,301.96,16,resort,Slow
+1599,91.60000000000001,3,public area,Fast
+1601,226.4,7,public area,Fast
+1602,105.63000000000001,5,hotel,Fast
+1603,155.22,6,resort,Slow
+1604,124.0,13,public institution,Slow
+1605,159.96,15,company,Slow
+1606,136.78,13,company,Slow
+1607,22.43,2,company,Slow
+1608,65.13,6,company,Slow
+1609,77.98,4,hotel,Slow
+1610,386.81,36,company,Slow
+1611,297.4,29,company,Slow
+1612,85.19,8,company,Slow
+1613,118.75,8,market,Fast
+1614,19.06,1,public institution,Fast
+1615,431.19,22,public area,Fast
+1616,399.8,16,public area,Fast
+1617,180.78,11,public area,Fast
+1619,1.16,1,restaurant,Fast
+1620,410.26,22,public area,Fast
+1621,36.0,2,public institution,Fast
+1623,69.42,5,apartment,Slow
+1624,91.00999999999999,4,apartment,Slow
+1625,5.66,1,public parking lot,Slow
+1626,32.48,3,public institution,Slow
+1629,119.36000000000001,6,market,Fast
+1631,81.16,12,sightseeing,Slow
+1633,54.7,4,public institution,Slow
+1634,197.6,8,public area,Slow
+1635,25.63,3,public institution,Slow
+1636,2.63,1,public area,Slow
+1637,15.259999999999998,4,apartment,Slow
+1638,164.65,8,public area,Fast
+1639,124.18,9,hotel,Slow
+1640,147.85,9,public area,Fast
+1641,403.61,16,golf,Fast
+1642,171.62,10,public area,Fast
+1643,102.67999999999999,7,hotel,Fast
+1644,56.620000000000005,5,public institution,Fast
+1645,18.1,1,public institution,Slow
+1646,134.88,10,public area,Fast
+1647,51.2,2,sightseeing,Fast
+1648,103.4,3,public institution,Slow
+1649,31.799999999999997,2,public institution,Slow
+1650,29.3,1,public institution,Slow
+1651,76.69999999999999,2,public institution,Slow
+1652,78.94,8,public area,Fast
+1655,135.66,11,resort,Slow
+1657,68.13,9,hotel,Slow
+1659,151.59,13,public parking lot,Fast
+1660,230.59,9,public parking lot,Fast
+1661,40.04,6,sightseeing,Slow
+1662,43.92,3,resort,Slow
+1665,98.0,8,public area,Slow
+1666,164.98,19,hotel,Slow
+1667,28.08,3,public area,Slow
+1671,17.08,6,public institution,Slow
+1672,122.5,8,public institution,Fast
+1673,153.56,8,public area,Fast
+1674,263.14,17,public area,Fast
+1675,98.2,3,market,Fast
+1676,36.7,1,public parking lot,Fast
+1677,9.84,2,public area,Slow
+1678,15.19,1,apartment,Slow
+1679,55.980000000000004,2,resort,Fast
+1680,1774.5,76,company,Slow
+1681,14.78,2,restaurant,Slow
+1688,514.18,14,public area,Fast
+1689,285.02,10,resort,Fast
+1691,203.5,16,sightseeing,Fast
+1692,95.28999999999999,3,public area,Fast
+1694,133.73,8,public area,Fast
+1695,200.97,9,company,Slow
+1696,12.88,1,restaurant,Slow
+1697,290.21,20,public institution,Fast
+1698,272.2,12,public parking lot,Fast
+1699,18.91,2,public institution,Fast
+1700,124.85,4,bus garage,Fast
+1701,72.1,7,hotel,Slow
+1702,183.53,6,bus garage,Fast
+1703,125.09,8,company,Fast
+1704,16.19,2,public area,Fast
+1705,107.96000000000001,5,public area,Fast
+1706,69.84,3,public parking lot,Fast
+1707,227.07999999999998,7,hotel,Fast
+1708,82.9,3,public area,Fast
+1709,236.67000000000002,8,public area,Fast
+1710,45.019999999999996,3,public area,Fast
+1711,1.62,1,public area,Slow
+1712,460.96,24,public institution,Fast
+1713,18.47,1,apartment,Slow
+1714,144.29,4,resort,Fast
+1715,61.97,3,hotel,Slow
+1716,125.60000000000001,3,public institution,Slow
+1717,87.62,4,public area,Fast
+1718,40.79,1,public parking lot,Fast
+1719,32.18,2,hotel,Slow
+1721,42.37,3,hotel,Slow
+1722,59.239999999999995,6,public area,Slow
+1723,25.6,1,public area,Fast
+1724,107.50999999999999,4,public area,Fast
+1725,28.53,1,public parking lot,Slow
+1726,95.0,5,hotel,Slow
+1727,125.47,12,hotel,Slow
+1728,95.84,3,hotel,Slow
+1729,112.13,4,public area,Fast
+1730,273.34,12,restaurant,Fast
+1731,127.2,10,public institution,Slow
+1732,176.0,12,public institution,Slow
+1733,550.76,24,public institution,Fast
+1734,55.349999999999994,2,public area,Fast
+1735,144.39,3,public area,Fast
+1736,129.81,3,public area,Fast
+1737,103.03,6,public institution,Fast
+1738,69.2,3,public institution,Slow
+1739,318.26,9,company,Slow
+1740,153.16,6,public area,Fast
+1741,172.62,9,public institution,Fast
+1742,36.08,1,public institution,Fast
+1743,21.63,1,public area,Fast
+1744,117.6,6,market,Fast
+1745,56.92,5,restaurant,Fast
+1746,103.3,6,public parking lot,Fast
+1747,46.47,7,public parking lot,Slow
+1748,2547.8,86,restaurant,Slow
+1749,669.72,16,apartment,Fast
+1750,6.16,1,apartment,Slow
+1751,18.63,1,apartment,Slow
+1752,351.18,13,public area,Fast
+1753,106.87,3,restaurant,Fast
+1754,1249.65,40,restaurant,Slow
+1755,81.33,5,hotel,Slow
+1757,74.56,5,restaurant,Fast
+1759,245.89000000000001,13,public parking lot,Fast
+1760,149.41,4,apartment,Slow
+1761,6.22,1,apartment,Slow
+1762,200.47,12,public area,Fast
+1763,563.01,26,public area,Fast
+1764,64.09,6,hotel,Slow
+1765,222.70000000000002,8,public institution,Slow
+1766,933.1,30,public institution,Slow
+1767,96.36,6,market,Fast
+1768,68.86,5,public area,Fast
+1773,150.89000000000001,7,public institution,Fast
+1779,60.96,1,apartment,Slow
+1780,385.93,11,public parking lot,Fast
+1781,31.82,1,restaurant,Fast
+1782,325.08,15,market,Slow
+1783,140.66,7,restaurant,Slow
+1784,480.15,36,apartment,Slow
+1785,710.95,52,apartment,Slow
+1786,69.75,4,apartment,Slow
+1787,1100.44,92,apartment,Slow
+1788,72.00999999999999,3,apartment,Slow
+1789,139.85,7,apartment,Slow
+1790,99.81,7,public parking lot,Slow
+1791,76.94,3,public area,Slow
+1793,82.59,4,public institution,Fast
+1794,108.03,4,golf,Slow
+1797,54.95,7,sightseeing,Fast
+1800,136.59,3,public area,Fast
+1801,101.78,5,public area,Fast
+1802,44.55,1,public parking lot,Fast
+1803,29.19,3,public institution,Fast
+1804,644.6,52,public area,Slow
+1805,21.02,1,sightseeing,Fast
+1806,10.15,1,resort,Slow
+1807,2.2,1,resort,Slow
+1808,3.28,1,resort,Slow
+1811,1018.53,63,public area,Fast
+1812,28.85,4,public area,Slow
+1813,462.0,39,public area,Fast
+1814,904.57,18,apartment,Slow
+1815,13.6,2,public area,Slow
+1816,91.41000000000001,3,apartment,Slow
+1817,260.1,9,company,Fast
+1818,285.3,29,public institution,Slow
+1819,58.4,10,public institution,Slow
+1820,19.7,3,public area,Slow
+1821,13.6,4,public institution,Slow
+1822,46.92,2,company,Slow
+1823,15.4,4,public institution,Slow
+1824,44.03,3,public parking lot,Slow
+1825,162.15,7,golf,Slow
+1827,368.13,15,public parking lot,Fast
+1828,49.49,9,restaurant,Slow
+1829,46.839999999999996,7,hotel,Slow
+1830,186.2,11,resort,Slow
+1831,29.14,7,sightseeing,Slow
+1832,6.8,1,public institution,Slow
+1833,185.60999999999999,9,apartment,Slow
+1834,385.23,15,apartment,Slow
+1835,62.620000000000005,3,apartment,Slow
+1836,51.31,1,hotel,Slow
+1837,57.89,3,apartment,Slow
+1838,34.2,2,apartment,Slow
+1839,50.69,2,public parking lot,Fast
+1840,27.3,1,apartment,Slow
+1842,50.04,2,sightseeing,Fast
+1843,3.14,1,sightseeing,Slow
+1844,172.97,5,apartment,Slow
+1845,37.64,1,company,Slow
+1846,138.01,6,golf,Slow
+1847,4.5,2,public institution,Slow
+1848,219.91,11,public parking lot,Fast
+1849,210.73000000000002,12,market,Fast
+1851,193.78,25,public area,Slow
+1852,262.5,11,apartment,Slow
+1853,229.9,14,apartment,Slow
+1854,124.57000000000001,7,company,Fast
+1855,11.19,1,public parking lot,Slow
+1856,27.53,1,company,Fast
+1857,66.99000000000001,5,public area,Fast
+1858,42.4,1,public parking lot,Fast
+1859,116.88,6,resort,Fast
+1860,579.58,13,public institution,Fast
+1861,39.49,3,public area,Fast
+1862,101.5,6,public area,Slow
+1863,49.2,1,apartment,Slow
+1864,176.11,3,apartment,Slow
+1865,65.1,1,apartment,Slow
+1866,25.34,4,apartment,Slow
+1867,10.260000000000002,2,apartment,Slow
+1868,35.95,2,public parking lot,Fast
+1871,128.1,13,hotel,Fast
+1873,46.48,9,restaurant,Slow
+1876,945.91,20,apartment,Fast
+1877,19.9,3,public area,Slow
+1878,31.45,1,public area,Fast
+1879,150.67,8,public area,Fast
+1880,8.68,1,apartment,Slow
+1881,70.17999999999999,4,public area,Fast
+1882,178.55,20,public area,Slow
+1883,44.35,9,public area,Slow
+1884,34.55,1,public institution,Fast
+1885,8.95,1,public institution,Fast
+1886,40.61,1,public area,Slow
+1889,53.849999999999994,4,sightseeing,Slow
+1891,26.830000000000002,23,public area,Slow
+1892,68.63,9,public parking lot,Slow
+1893,59.72,3,company,Slow
+1897,155.1,9,public area,Fast
+1898,124.86,5,public area,Fast
+1901,6.67,1,restaurant,Slow
+1902,7.76,2,apartment,Slow
+1903,0.1,1,public institution,Slow
+1904,31.29,5,company,Slow
+1905,36.8,3,public institution,Slow
+1906,39.72,4,apartment,Slow
+1911,189.22,9,public institution,Fast
+1912,715.59,32,public institution,Fast
+1913,207.63,9,public institution,Fast
+1914,122.28,4,public parking lot,Fast
+1915,74.42,4,public institution,Fast
+1916,1.07,1,sightseeing,Slow
+1917,20.33,3,public area,Fast
+1918,1.96,1,public institution,Fast
+1919,1406.89,88,public parking lot,Fast
+1920,241.38,11,public institution,Fast
+1921,8.01,1,apartment,Fast
+1922,654.58,13,public parking lot,Fast
+1923,257.92,9,public parking lot,Fast
+1924,102.78999999999999,3,apartment,Slow
+1925,237.29000000000002,9,apartment,Fast
+1926,954.03,18,public parking lot,Slow
+1927,26.09,1,hotel,Fast
+1928,55.56,2,apartment,Slow
+1929,756.5600000000001,13,public parking lot,Slow
+1930,61.42,4,public area,Fast
+1931,191.61,10,public parking lot,Fast
+1932,56.73,2,public parking lot,Fast
+1933,6.0,2,public institution,Slow
+1934,106.1,8,public area,Slow
+1935,51.36,2,public area,Fast
+1936,35.5,3,public area,Fast
+1937,17.61,5,public institution,Fast
+1938,7.91,1,public parking lot,Fast
+1939,6.06,1,restaurant,Slow
+1942,39.3,1,apartment,Slow
+1943,46.900000000000006,2,apartment,Slow
+1944,38.1,4,public institution,Slow
+1945,28.080000000000002,4,public area,Slow
+1946,6.28,1,apartment,Slow
+1947,11.46,2,resort,Slow
+1948,48.69,4,sightseeing,Fast
+1949,70.67,2,restaurant,Fast
+1950,231.7,27,public area,Slow
+1951,43.989999999999995,4,public area,Slow
+1952,49.0,5,apartment,Slow
+1953,147.6,16,apartment,Slow
+1954,371.68,14,public institution,Fast
+1955,47.35,1,public institution,Fast
+1958,22.36,3,company,Slow
+1962,10.42,2,public institution,Fast
+1963,55.82,3,public institution,Fast
+1964,34.59,4,public area,Slow
+1966,49.94,3,apartment,Slow
+1967,115.37,9,apartment,Slow
+1968,108.78,7,apartment,Slow
+1969,227.97,26,hotel,Slow
+1970,478.44,14,apartment,Slow
+1971,533.59,19,public institution,Fast
+1972,732.69,44,public area,Fast
+1973,127.36,5,public area,Fast
+1975,30.72,4,golf,Slow
+1976,17.51,1,public area,Slow
+1977,10.1,1,public institution,Slow
+1978,73.3,9,public institution,Slow
+1979,30.92,1,public institution,Fast
+1980,61.01,3,public institution,Fast
+1981,84.69,6,public institution,Fast
+1982,79.14,10,golf,Fast
+1983,59.13,9,public area,Slow
+1984,10.55,1,public institution,Slow
+1985,2.86,1,restaurant,Slow
+1989,92.75,3,restaurant,Fast
+1990,29.7,1,sightseeing,Fast
+1991,145.09,9,public area,Slow
+1992,61.47,10,resort,Slow
+1995,72.27,2,market,Fast
+1997,34.32,5,sightseeing,Slow
+1998,34.230000000000004,3,resort,Slow
+1999,1341.48,65,public area,Fast
+2000,38.07,2,public institution,Fast
+2001,25.89,2,apartment,Slow
+2002,49.91,3,public institution,Fast
+2003,193.29,7,public area,Fast
+2004,20.89,1,public area,Fast
+2005,30.35,1,public area,Fast
+2006,0.05,2,restaurant,Slow
+2007,95.32,6,public parking lot,Fast
+2008,92.0,7,public institution,Fast
+2010,41.51,2,public area,Fast
+2011,60.78,3,public institution,Fast
+2012,293.78,8,company,Fast
+2013,85.91,4,public area,Fast
+2014,47.31,5,public institution,Fast
+2015,546.6,22,public institution,Slow
+2016,236.21,15,public area,Fast
+2017,7.71,4,market,Slow
+2018,190.0,8,public area,Slow
+2019,163.18,7,public area,Fast
+2020,93.26,6,public parking lot,Fast
+2021,18.4,3,sightseeing,Slow
+2022,65.7,3,public parking lot,Fast
+2023,103.31,5,hotel,Slow
+2024,22.9,5,sightseeing,Slow
+2025,81.76,3,apartment,Fast
+2027,12.43,4,restaurant,Slow
+2028,9.549999999999999,2,apartment,Slow
+2029,4.3,1,public parking lot,Slow
+2030,4.97,1,apartment,Slow
+2031,137.47,6,apartment,Slow
+2032,137.39,17,hotel,Slow
+2033,22.48,4,restaurant,Slow
+2034,6.1899999999999995,2,apartment,Slow
+2035,6.699999999999999,2,restaurant,Slow
+2036,3.7,1,company,Slow
+2037,3.3,1,public institution,Slow
+2038,1.57,1,apartment,Slow
+2039,2.73,1,sightseeing,Slow
+2040,93.71000000000001,2,sightseeing,Fast
+2042,28.44,4,public area,Slow
+2043,25.42,2,market,Fast
+2044,7.2,3,market,Slow
+2045,74.36,5,public area,Fast
+2046,522.2,35,public area,Slow
+2048,173.66,7,apartment,Slow
+2049,142.58,7,apartment,Slow
+2050,59.68,4,apartment,Fast
+2051,191.24,13,restaurant,Fast
+2052,14.32,2,market,Fast
+2053,8.8,2,hotel,Slow
+2055,49.77,2,sightseeing,Fast
+2056,8.21,1,bus garage,Fast
+2058,39.45,1,company,Fast
+2059,425.15999999999997,81,apartment,Slow
+2060,308.68,50,apartment,Slow
+2061,28.45,3,sightseeing,Slow
+2062,24.55,6,public area,Slow
+2063,11.48,1,sightseeing,Slow
+2064,92.23,13,public area,Slow
+2065,112.39,6,apartment,Fast
+2066,225.36,8,public institution,Fast
+2067,29.23,1,apartment,Fast
+2068,1376.29,89,golf,Slow
+2071,13.98,2,public area,Fast
+2072,62.35,2,market,Fast
+2073,2.07,1,apartment,Slow
+2075,19.72,2,public parking lot,Fast
+2076,135.67000000000002,8,public area,Fast
+2077,151.05,8,market,Fast
+2078,20.75,2,public institution,Fast
+2079,38.61,4,company,Fast
+2080,106.36,5,apartment,Fast
+2081,72.85,4,apartment,Slow
+2082,25.25,2,apartment,Slow
+2083,126.66,14,resort,Slow
+2084,160.91,10,public area,Fast
+2085,63.440000000000005,2,apartment,Fast
+2086,154.96,11,public area,Fast
+2087,116.64999999999999,10,resort,Slow
+2088,37.69,2,resort,Slow
+2095,936.09,39,apartment,Fast
+2096,71.5,8,apartment,Slow
+2097,11.6,1,apartment,Slow
+2098,11.04,1,apartment,Slow
+2099,20.53,2,apartment,Slow
+2100,9.25,1,apartment,Slow
+2101,27.5,4,apartment,Slow
+2102,56.53,2,public institution,Slow
+2106,33.59,5,restaurant,Slow
+2108,24.44,1,public area,Fast
+2109,8.11,3,public institution,Slow
+2110,9.96,1,public area,Slow
+2111,79.9,2,apartment,Slow
+2112,132.46,3,resort,Slow
+2113,82.6,2,resort,Slow
+2114,237.04,20,resort,Slow
+2115,202.13,18,apartment,Fast
+2116,24.91,1,public institution,Fast
+2117,32.41,2,hotel,Slow
+2120,19.42,5,restaurant,Slow
+2121,104.45,7,public parking lot,Slow
+2125,120.8,4,apartment,Fast
+2126,50.5,12,public area,Slow
+2129,20.3,2,hotel,Fast
+2132,13.360000000000001,2,hotel,Slow
+2135,36.09,7,sightseeing,Slow
+2136,138.5,27,apartment,Slow
+2137,75.91,10,public institution,Slow
+2138,30.61,3,apartment,Slow
+2139,27.29,3,apartment,Slow
+2140,9.86,1,restaurant,Slow
+2141,306.09999999999997,6,apartment,Slow
+2142,29.46,4,restaurant,Slow
+2143,32.45,3,resort,Slow
+2144,29.21,3,public area,Slow
+2145,8.95,1,hotel,Slow
+2146,15.47,2,hotel,Slow
+2147,22.799999999999997,2,public institution,Slow
+2148,90.32,7,public area,Fast
+2149,22.92,2,public institution,Fast
+2150,117.16,5,public institution,Fast
+2152,109.0,12,public area,Slow
+2154,1.36,1,restaurant,Slow
+2155,31.549999999999997,3,resort,Slow
+2156,3.0,1,public institution,Slow
+2157,1.01,1,company,Slow
+2158,4.2,1,public institution,Slow
+2159,5.71,1,restaurant,Slow
+2160,25.9,1,apartment,Slow
+2161,23.31,1,resort,Slow
+2162,374.39,21,resort,Slow
+2163,5.4,1,restaurant,Slow
+2164,753.88,67,public area,Slow
+2165,10.35,2,company,Slow
+2167,49.17,3,public area,Fast
+2169,19.04,2,sightseeing,Slow
+2173,89.85,7,public area,Fast
+2176,10.5,1,public institution,Slow
+2177,5.86,1,restaurant,Slow
+2178,8.8,1,public institution,Slow
+2179,12.0,2,public institution,Slow
+2181,67.35,3,company,Fast
+2183,63.14,3,public parking lot,Slow
+2186,0.4,1,public institution,Slow
+2191,116.61,8,hotel,Slow
+2192,15.27,2,restaurant,Slow
+2193,68.03,2,public parking lot,Slow
+2194,8.64,1,restaurant,Fast
+2195,7.98,1,public area,Fast
+2200,525.68,30,public area,Fast
+2201,6.48,1,public area,Fast
+2202,10.49,1,public parking lot,Fast
+2205,14.29,3,restaurant,Slow
+2206,357.4,21,apartment,Slow
+2207,130.20000000000002,7,apartment,Slow
+2208,132.02,8,public parking lot,Fast
+2209,18.5,4,market,Fast
+2210,72.56,2,public area,Fast
+2211,12.4,1,public institution,Fast
+2218,22.39,7,market,Slow
+2223,89.66,3,company,Fast
+2224,31.089999999999996,2,public area,Fast
+2227,2.82,1,golf,Slow
+2228,521.41,29,public parking lot,Fast
+2229,536.02,20,market,Fast
+2230,59.29,9,restaurant,Slow
+2231,72.64,2,company,Fast
+2232,55.78,2,public parking lot,Fast
+2236,4.1,1,restaurant,Slow
+2240,29.36,2,public institution,Fast
+2245,44.24,4,public area,Slow
+2250,29.3,3,public parking lot,Fast
+2255,95.9,11,public institution,Slow
+2260,34.760000000000005,2,apartment,Slow
+2264,16.99,3,company,Slow
+2268,34.07,2,market,Fast
+2271,2.12,1,hotel,Slow
+2272,51.69,1,market,Fast
+2279,90.9,6,apartment,Slow
+2280,28.2,1,apartment,Slow
+2281,37.97,3,restaurant,Slow
+2282,105.12,3,sightseeing,Fast
+2284,220.14,25,company,Slow
+2285,33.07,6,company,Slow
+2286,134.3,10,resort,Slow
+2288,30.25,2,public institution,Slow
+2292,64.24,6,resort,Slow
+2294,85.09,4,public parking lot,Fast
+2295,19.33,1,public area,Slow
+2296,50.13,1,public institution,Fast
+2297,47.47,1,sightseeing,Fast
+2298,123.03999999999999,5,market,Fast
+2300,232.1,11,public institution,Slow
+2301,102.5,6,public institution,Slow
+2302,44.239999999999995,3,apartment,Slow
+2303,210.64000000000001,15,apartment,Slow
+2304,22.52,2,apartment,Slow
+2306,179.86,21,resort,Slow
+2307,51.0,2,public area,Slow
+2308,610.72,57,apartment,Slow
+2311,92.8,10,apartment,Slow
+2312,19.5,3,company,Slow
+2313,41.14,3,public institution,Fast
+2314,60.12,3,apartment,Fast
+2315,392.94,21,public institution,Fast
+2316,154.13,3,market,Fast
+2317,5.1,1,public institution,Fast
+2318,58.81,3,sightseeing,Fast
+2319,26.01,1,apartment,Fast
+2320,55.99,8,market,Fast
+2321,6.1,1,public area,Fast
+2323,409.99,25,public area,Slow
+2324,133.14000000000001,12,public area,Slow
+2325,115.78,13,public institution,Fast
+2326,62.669999999999995,5,sightseeing,Fast
+2327,71.15,4,market,Fast
+2329,6.279999999999999,3,apartment,Slow
+2332,47.6,5,hotel,Slow
+2334,23.8,1,public institution,Slow
+2336,137.64,4,public parking lot,Fast
+2340,7.53,2,restaurant,Slow
+2341,5.0,1,public area,Fast
+2342,43.410000000000004,2,public parking lot,Fast
+2343,60.45,1,camping,Fast
+2344,12.94,1,restaurant,Slow
+2345,10.88,1,restaurant,Slow
+2346,21.36,2,public area,Slow
+2347,12.040000000000001,2,restaurant,Slow
+2348,43.44,2,public parking lot,Fast
+2349,3.55,1,public institution,Fast
+2350,12.28,1,apartment,Fast
+2356,65.89,4,sightseeing,Fast
+2357,3.01,1,company,Slow
+2358,7.27,2,company,Slow
+2359,23.12,3,public parking lot,Slow
+2360,25.14,5,sightseeing,Slow
+2362,105.3,9,public institution,Slow
+2368,10.78,1,public institution,Slow
+2369,5.68,1,restaurant,Slow
+2371,14.350000000000001,3,market,Fast
+2372,37.349999999999994,2,apartment,Fast
+2373,0.3,1,public institution,Slow
+2375,22.42,4,public institution,Slow
+2376,3.23,1,company,Slow
+2377,65.07,4,public parking lot,Fast
+2378,9.72,1,company,Slow
+2379,21.0,3,public institution,Slow
+2381,10.04,1,public institution,Fast
+2383,78.89,3,resort,Fast
+2384,6.59,1,resort,Slow
+2385,4.55,1,restaurant,Slow
+2389,948.87,33,apartment,Slow
+2390,336.2,10,apartment,Slow
+2391,47.69,5,hotel,Slow
+2392,5.08,1,resort,Slow
+2395,1507.78,32,apartment,Slow
+2396,225.03,12,sightseeing,Fast
+2405,29.6,3,public area,Slow
+2406,25.47,3,resort,Slow
+2407,3.3,1,resort,Slow
+2409,10.3,2,restaurant,Slow
+2411,90.84,9,public institution,Slow
+2413,13.98,1,public institution,Fast
+2414,140.7,8,apartment,Fast
+2418,5.72,1,apartment,Slow
+2425,587.69,18,public area,Fast
+2426,955.3,47,public institution,Slow
+2429,10.88,1,hotel,Slow
+2431,339.98,35,apartment,Slow
+2432,21.72,2,apartment,Slow
+2433,44.150000000000006,4,sightseeing,Slow
+2436,181.55,4,golf,Slow
+2438,8.82,1,public institution,Fast
+2439,32.8,2,sightseeing,Slow
+2445,0.75,1,market,Slow
+2446,3.16,1,restaurant,Slow
+2447,270.18,11,public institution,Fast
+2448,29.86,3,resort,Slow
+2449,17.76,1,apartment,Slow
+2450,39.25,2,apartment,Fast
+2452,10.46,1,public area,Fast
+2454,35.89,2,apartment,Slow
+2455,36.32,1,apartment,Slow
+2456,23.44,1,sightseeing,Fast
+2457,42.72,2,apartment,Slow
+2458,36.959999999999994,3,public institution,Fast
+2460,34.04,2,public institution,Fast
+2461,55.300000000000004,4,public area,Fast
+2464,13.8,1,apartment,Slow
+2466,28.55,1,resort,Fast
+2472,3.19,1,apartment,Slow
+2473,7.21,1,resort,Slow
+2474,22.57,4,apartment,Slow
+2475,47.45,5,restaurant,Slow
+2478,45.99,1,hotel,Slow
+2479,13.75,2,company,Slow
+2482,12.61,2,hotel,Slow
+2483,6.04,1,hotel,Slow
+2484,15.69,1,hotel,Slow
+2485,98.34,9,sightseeing,Fast
+2486,3.3,1,company,Slow
+2488,848.46,25,public area,Fast
+2489,5.78,1,public institution,Slow
+2492,30.36,1,company,Slow
+2494,15.0,2,resort,Slow
+2497,88.18,4,sightseeing,Fast
+2499,269.51,18,public institution,Slow
+2500,1.0,1,public institution,Slow
+2501,359.3,14,public institution,Slow
+2502,19.9,1,public institution,Fast
+2503,146.34,16,hotel,Slow
+2504,409.39,11,market,Slow
+2505,4517.25,134,accommodation,Slow
+2506,2.32,1,company,Fast
+2507,45.8,1,hotel,Fast
+2509,8.24,2,public area,Slow
+2517,65.00999999999999,3,restaurant,Slow
+2518,670.0699999999999,44,apartment,Slow
+2519,39.129999999999995,2,public area,Fast
+2529,42.4,1,apartment,Slow
+2532,6.02,1,sightseeing,Fast
+2533,38.24,1,sightseeing,Fast
+2537,22.9,1,public institution,Slow
+2538,0.37,1,apartment,Slow
+2539,23.8,1,public institution,Slow
+2540,132.4,5,public institution,Slow
+2541,0.64,1,hotel,Slow
+2543,34.48,1,apartment,Slow
+2544,72.65,7,apartment,Slow
+2547,33.519999999999996,2,sightseeing,Fast
+2552,21.75,1,apartment,Slow
+2553,9.08,2,sightseeing,Fast
+2554,13.36,1,apartment,Slow
+2555,55.82,2,public institution,Fast
+2556,0.4,2,public institution,Slow
+2560,10.0,1,company,Slow
+2561,8.65,1,apartment,Slow
+2569,31.09,4,company,Slow
+2570,97.28,8,apartment,Slow
+2572,25.64,1,apartment,Slow
+2573,8.53,1,apartment,Slow
+2574,41.41,2,apartment,Fast
+2575,56.09,2,apartment,Fast
+2576,31.5,2,public institution,Slow
+2577,134.8,4,public institution,Slow
+2578,4.6,1,public institution,Slow
+2579,31.9,2,public institution,Slow
+2580,44.3,2,public institution,Slow
+2581,236.37,28,apartment,Fast
+2582,24.25,3,apartment,Fast
+2583,6.06,1,apartment,Slow
+2584,11.96,2,company,Slow
+2585,48.05,1,public area,Fast
+2587,174.88,7,sightseeing,Fast
+2592,3.71,1,public area,Slow
+2593,6.51,2,restaurant,Slow
+2594,35.11,3,public parking lot,Fast
+2597,57.989999999999995,2,public institution,Fast
+2601,7.01,1,company,Fast
+2602,58.86,2,apartment,Fast
+2605,86.7,8,apartment,Slow
+2606,145.57,15,apartment,Slow
+2607,73.47,2,market,Fast
+2608,18.83,1,restaurant,Slow
+2609,408.74,37,apartment,Slow
+2611,11.7,1,public institution,Slow
+2612,10.2,1,public institution,Slow
+2613,11.14,1,apartment,Slow
+2616,1.76,1,sightseeing,Fast
+2617,7.51,1,public area,Fast
+2619,46.53,1,public area,Fast
+2621,49.54,2,public parking lot,Fast
+2629,8.7,1,public institution,Slow
+2630,12.3,1,apartment,Slow
+2647,22.28,2,apartment,Slow
+2649,0.5,1,public institution,Slow
+2670,28.73,2,sightseeing,Fast
+2671,7.47,2,company,Fast
